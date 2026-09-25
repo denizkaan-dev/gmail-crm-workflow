@@ -1,0 +1,50 @@
+[
+  {
+    "message_id": "msg-001",
+    "thread_id": "thr-A",
+    "sender": "Sarah Miller <sarah@brightbakery.com>",
+    "subject": "Quote for online ordering system",
+    "body": "Hi,\nI'm the owner from Bright Bakery. We'd like a quote for an online ordering page for our two locations.\nOur budget is around $2,000.\n\nThanks,\nSarah",
+    "received_at": "2026-09-20T09:12:00Z"
+  },
+  {
+    "message_id": "msg-002",
+    "thread_id": "thr-A",
+    "sender": "Sarah Miller <sarah@brightbakery.com>",
+    "subject": "Re: Quote for online ordering system",
+    "body": "Hi again,\nForgot to add my phone number: +1 415 555 0142. Best time to reach me is mornings.",
+    "received_at": "2026-09-20T10:03:00Z"
+  },
+  {
+    "message_id": "msg-003",
+    "thread_id": "thr-B",
+    "sender": "John Carter <john.carter@northfield.io>",
+    "subject": "Export not working",
+    "body": "Hello,\nThe CSV export button has not been working since yesterday. We get an error page every time.\nCompany: Northfield Analytics",
+    "received_at": "2026-09-21T14:40:00Z"
+  },
+  {
+    "message_id": "msg-001",
+    "thread_id": "thr-A",
+    "sender": "Sarah Miller <sarah@brightbakery.com>",
+    "subject": "Quote for online ordering system",
+    "body": "(same message delivered again - simulates a re-sync or a second worker)",
+    "received_at": "2026-09-20T09:12:00Z"
+  },
+  {
+    "message_id": "msg-004",
+    "thread_id": "thr-C",
+    "sender": "info@lakeside-shop.com",
+    "subject": "Question",
+    "body": "Hello,\nPlease get back to me when you can.",
+    "received_at": "2026-09-22T08:15:00Z"
+  },
+  {
+    "message_id": "msg-005",
+    "thread_id": "thr-D",
+    "sender": "Sarah Miller <sarah@brightbakery.com>",
+    "subject": "Can we see a demo?",
+    "body": "Hi,\nBefore we decide, could we book a demo of the ordering page next week?",
+    "received_at": "2026-09-23T11:30:00Z"
+  }
+]

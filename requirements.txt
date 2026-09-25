@@ -1,0 +1,13 @@
+# Core (demo mode needs nothing beyond the standard library)
+python-dotenv>=1.0
+
+# Gmail
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+
+# LLM extraction (install the one you use)
+anthropic>=0.40
+openai>=1.50
+
+# Tests
+pytest>=8.0
