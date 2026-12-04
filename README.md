@@ -111,3 +111,7 @@ docs/WALKTHROUGH.md      # written walkthrough
 ## Production next steps
 
 Not included in this prototype: hosting and scheduling, a real CRM adapter, Google OAuth app verification for non-test users, and a review UI for flagged records.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
