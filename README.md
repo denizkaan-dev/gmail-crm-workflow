@@ -108,6 +108,14 @@ tests/                   # pytest suite
 docs/WALKTHROUGH.md      # written walkthrough
 ```
 
+## Status
+
+Demo / prototype.
+
+- **Verified:** the full pipeline on the sample inbox, using the offline extractor and the SQLite mock CRM (10 automated tests, plus the quick start above).
+- **Unit-tested with sample payloads, not against live services:** Gmail message parsing and LLM output normalization.
+- **Needs your own credentials to try:** reading a real Gmail inbox, and the Claude / OpenAI extractors.
+
 ## Production next steps
 
 Not included in this prototype: hosting and scheduling, a real CRM adapter, Google OAuth app verification for non-test users, and a review UI for flagged records.
