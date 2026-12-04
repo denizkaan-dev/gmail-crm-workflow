@@ -1,5 +1,7 @@
 # Gmail-to-CRM AI Workflow
 
+[![CI](https://github.com/denizkaan-dev/gmail-crm-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/denizkaan-dev/gmail-crm-workflow/actions/workflows/ci.yml)
+
 > **Demo project.** A working prototype of a common small-business automation: turn incoming customer emails into clean CRM records, reliably and without duplicates.
 
 The workflow reads a Gmail inbox, extracts structured fields from each customer request (with an LLM or an offline rule-based extractor), and creates or updates a contact in a CRM.
@@ -112,6 +114,7 @@ docs/WALKTHROUGH.md      # written walkthrough
 
 Demo / prototype.
 
+- **CI:** every push runs the tests and replays the quick start on Python 3.10, 3.12 and 3.14.
 - **Verified:** the full pipeline on the sample inbox, using the offline extractor and the SQLite mock CRM (10 automated tests, plus the quick start above).
 - **Unit-tested with sample payloads, not against live services:** Gmail message parsing and LLM output normalization.
 - **Needs your own credentials to try:** reading a real Gmail inbox, and the Claude / OpenAI extractors.
